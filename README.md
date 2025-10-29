@@ -1,14 +1,14 @@
-# 🎮 Tic-Tac-Toe Console Game (C Language)
+# ❌⭕ Tic-Tac-Toe Console Game (C Language)
 
 A classic two-player Tic-Tac-Toe game implemented as a console application using the C programming language.
 
-## 🌟 Overview
+## Overview
 
 * Tic-tac-toe is a two-player game played on a $3 \times 3$ grid.
 * Players take turns placing marks (X or O) to achieve three in a row. 
 * This is a console-based implementation using C.
 
-## 💡 Project Structure and Logic
+## Project Structure and Logic
 
 The game logic is managed by a $10$-element global char array named tile (indices $1$ to $9$ represent the board).
 
@@ -22,7 +22,7 @@ The game logic is managed by a $10$-element global char array named tile (indice
 
 The game runs in a do-while loop until wincondition() returns $1$ (winner) or $0$ (draw). It validates player input and updates the tile array with the respective marks ('X' or 'O').
 
-## ✅ Conclusion and Future Scope
+## Conclusion and Future Scope
 
 This project demonstrates core C programming concepts (arrays, functions, loops) through an engaging game.
 
